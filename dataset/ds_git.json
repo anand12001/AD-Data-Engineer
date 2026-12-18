@@ -16,7 +16,7 @@
 			"location": {
 				"type": "HttpServerLocation",
 				"relativeUrl": {
-					"value": "anand12001/AD-Data-Engineer/refs/heads/main/{@dataset().load_flag}",
+					"value": "anand12001/AD-Data-Engineer/refs/heads/main/@{dataset().load_flag}",
 					"type": "Expression"
 				}
 			},
