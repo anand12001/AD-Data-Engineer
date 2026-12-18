@@ -1,0 +1,16 @@
+{
+	"name": "addatafactory21",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "uksouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c4ca6a87-a5b1-4a4a-b39c-6cbe385a21e3",
+		"tenantId": "78a80445-19b1-4280-a6b3-e4d5d0edd91a"
+	}
+}
