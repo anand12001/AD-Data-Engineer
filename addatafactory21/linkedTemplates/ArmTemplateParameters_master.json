@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "addatafactory21"
+		},
+		"add_link_sql_password": {
+			"value": ""
+		},
+		"add_link_sql_properties_typeProperties_server": {
+			"value": "addatabase.database.windows.net"
+		},
+		"add_link_sql_properties_typeProperties_database": {
+			"value": "addatabase"
+		},
+		"add_link_sql_properties_typeProperties_userName": {
+			"value": "adminanand"
+		},
+		"salse_link_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
