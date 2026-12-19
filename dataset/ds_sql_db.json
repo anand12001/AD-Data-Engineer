@@ -5,6 +5,11 @@
 			"referenceName": "add_link_sql",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"table_name": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "AzureSqlTable",
 		"schema": [
@@ -64,8 +69,11 @@
 			}
 		],
 		"typeProperties": {
-			"schema": "dbo",
-			"table": "Car_Sales"
+			"schema": "",
+			"table": {
+				"value": "@dataset().table_name",
+				"type": "Expression"
+			}
 		}
 	}
 }
